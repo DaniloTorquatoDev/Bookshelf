@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+header{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ flex-direction: column;
+ border-bottom: 1px solid black ;
+ margin-bottom: 20px; 
+}
+header p,h1 {
+    margin: 9px;
+}
+
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.main button {
+    color: white;
+    background-color: black;
+    padding: 8px 15px;
+    border-radius: 60px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    margin: 10px;
+      transition: background-color 0.4s ease, 
+                  box-shadow 0.4s ease, 
+                  transform 0.4s ease;
+    
+}
+.main button:hover {
+    background-color: #2980b9;
+      box-shadow: 0px 0px 15px rgba(41, 128, 185, 0.7);
+      transform: scale(1.05);
+}
+
+   .azuis button {
+    background-color: #2980b9;
+    box-shadow: 0px 0px 15px rgba(41, 128, 185, 0.7);
+    transition: background-color 0.4s ease, 
+                box-shadow 0.4s ease, 
+                transform 0.4s ease; 
+}
+
+
+
+
+.azuis button:hover {
+     background-color: black;
+      box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.7);
+      transform: scale(1.05);
+}
+
+.azuis .diferente{
+     color: white;
+    background-color: black;
+    padding: 8px 15px;
+    border-radius: 60px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    margin: 10px;
+      transition: background-color 0.4s ease, 
+                  box-shadow 0.4s ease, 
+                  transform 0.4s ease;
+}
+.azuis .diferente:hover {
+    background-color: #2980b9;
+      box-shadow: 0px 0px 15px rgba(41, 128, 185, 0.7);
+      transform: scale(1.05);
+
+}
+
+.main img{
+    width: 450px;
+}
+
+
+.catalogo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.catalogo p {
+    margin: 9px;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 14px;
+}
